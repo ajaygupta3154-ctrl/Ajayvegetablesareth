@@ -95,7 +95,6 @@ export const T = {
   orderNotFound: { gu: 'ઓર્ડર મળેલ નથી', hi: 'ऑर्डर नहीं मिला' },
   yourOrderCode: { gu: 'તમારો ઓર્ડર ID', hi: 'आपकी ऑर्डर ID' },
   ordersAdmin: { gu: 'ઓર્ડર મેનેજ કરો', hi: 'ऑर्डर मैनेज करें' },
-  deliverySlot: { gu: 'ડિલિવરી સમય પસંદ કરો', hi: 'डिलीवरी समय चुनें' },
   searchPlaceholder: { gu: 'શાકભાજી શોધો... (બટાકા / आलू / Potato)', hi: 'सब्ज़ी खोजें... (आलू / બટાકા / Potato)' },
   otherVillage: { gu: 'અન્ય ગામ', hi: 'अन्य गाँव' },
   enterVillageName: { gu: 'ગામનું નામ લખો', hi: 'गाँव का नाम लिखें' },
