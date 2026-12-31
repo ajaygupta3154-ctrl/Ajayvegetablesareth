@@ -5,7 +5,6 @@ import {
   CartItem,
   SHOP,
   VILLAGES,
-  OWNER_MOBILE,
   FREE_DELIVERY_MIN,
   DELIVERY_CHARGE,
   CATEGORIES,
@@ -63,8 +62,6 @@ export default function App() {
   );
   const [customerLoginOpen, setCustomerLoginOpen] = useState(false);
   const [loginMobileInput, setLoginMobileInput] = useState('');
-  const [ownerMobileInput, setOwnerMobileInput] = useState('');
-  const [ownerPinInput, setOwnerPinInput] = useState('');
   const [loginError, setLoginError] = useState<string | null>(null);
   const [orderTick, setOrderTick] = useState(0);
   const [bulkOpen, setBulkOpen] = useState(false);
@@ -121,24 +118,6 @@ export default function App() {
   const cartCount = cart.length;
   const subtotal = cart.reduce((s, i) => s + i.amount, 0);
   const cartTotal = subtotal + (subtotal >= FREE_DELIVERY_MIN || subtotal === 0 ? 0 : DELIVERY_CHARGE);
-
-  function ownerLogin() {
-    if (ownerMobileInput.replace(/\D/g, '') === OWNER_MOBILE && ownerPinInput === '7890') {
-      setIsAdmin(true);
-      setOwnerLoginOpen(false);
-      setOwnerMobileInput('');
-      setOwnerPinInput('');
-      setLoginError(null);
-      localStorage.setItem('ajay_owner', '1');
-    } else {
-      setLoginError(t('wrongCredentials', lang));
-    }
-  }
-
-  function ownerLogout() {
-    setIsAdmin(false);
-    localStorage.removeItem('ajay_owner');
-  }
 
   useEffect(() => {
     if (localStorage.getItem('ajay_owner') === '1') setIsAdmin(true);
