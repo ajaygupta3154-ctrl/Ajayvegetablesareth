@@ -1,0 +1,4 @@
+project_id = "dlryrmoghmxvdzxlrrti"
+
+[functions.shop-api]
+verify_jwt = false
